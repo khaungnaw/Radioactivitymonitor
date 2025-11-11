@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: RadioactivityMonitor.Batch/Dockerfile
+    container_name: radioactivity_batch
+
+  tests:
+    build:
+      context: .
+      dockerfile: RadioactivityMonitor.Tests/Dockerfile
+    container_name: radioactivity_tests

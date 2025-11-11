@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "VNrydheQHbc=",
+  "success": true,
+  "projectFilePath": "D:\\RadioactivityMonitor\\RadioactivityMonitor.Batch\\RadioactivityMonitor.Batch.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Besam Khaung Naw\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.10\\microsoft.extensions.dependencyinjection.9.0.10.nupkg.sha512",
+    "C:\\Users\\Besam Khaung Naw\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.10\\microsoft.extensions.dependencyinjection.abstractions.9.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\RadioactivityMonitor.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\RadioactivityMonitor.Core.AssemblyInfoInputs.cache
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\RadioactivityMonitor.Core.AssemblyInfo.cs
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\RadioactivityMonitor.Core.csproj.CoreCompileInputs.cache
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\bin\Debug\net9.0\RadioactivityMonitor.Core.deps.json
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\bin\Debug\net9.0\RadioactivityMonitor.Core.dll
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\bin\Debug\net9.0\RadioactivityMonitor.Core.pdb
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\RadioactivityMonitor.Core.dll
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\refint\RadioactivityMonitor.Core.dll
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\RadioactivityMonitor.Core.pdb
+D:\RadioactivityMonitor\RadioactivityMonitor.Core\obj\Debug\net9.0\ref\RadioactivityMonitor.Core.dll

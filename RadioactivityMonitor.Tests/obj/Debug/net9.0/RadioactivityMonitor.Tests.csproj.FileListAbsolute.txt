@@ -1,0 +1,7 @@
+D:\RadioactivityMonitor\RadioactivityMonitor.Tests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_RadioactivityMonitor.Tests
+D:\RadioactivityMonitor\RadioactivityMonitor.Tests\bin\Debug\net9.0\CoverletSourceRootsMapping_RadioactivityMonitor.Tests
+D:\RadioactivityMonitor\RadioactivityMonitor.Tests\obj\Debug\net9.0\RadioactivityMonitor.Tests.csproj.AssemblyReference.cache
+D:\RadioactivityMonitor\RadioactivityMonitor.Tests\obj\Debug\net9.0\RadioactivityMonitor.Tests.GeneratedMSBuildEditorConfig.editorconfig
+D:\RadioactivityMonitor\RadioactivityMonitor.Tests\obj\Debug\net9.0\RadioactivityMonitor.Tests.AssemblyInfoInputs.cache
+D:\RadioactivityMonitor\RadioactivityMonitor.Tests\obj\Debug\net9.0\RadioactivityMonitor.Tests.AssemblyInfo.cs
+D:\RadioactivityMonitor\RadioactivityMonitor.Tests\obj\Debug\net9.0\RadioactivityMonitor.Tests.csproj.CoreCompileInputs.cache

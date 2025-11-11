@@ -1,0 +1,5 @@
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.csproj.AssemblyReference.cache
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.AssemblyInfoInputs.cache
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.AssemblyInfo.cs
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.csproj.CoreCompileInputs.cache
