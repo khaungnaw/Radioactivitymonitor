@@ -3,3 +3,14 @@ D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\Rad
 D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.AssemblyInfoInputs.cache
 D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.AssemblyInfo.cs
 D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.csproj.CoreCompileInputs.cache
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\bin\Debug\net8.0\RadioactivityMonitor.Infrastructure.deps.json
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\bin\Debug\net8.0\RadioactivityMonitor.Infrastructure.dll
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\bin\Debug\net8.0\RadioactivityMonitor.Infrastructure.pdb
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\bin\Debug\net8.0\RadioactivityMonitor.Core.dll
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\bin\Debug\net8.0\RadioactivityMonitor.Core.pdb
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.sourcelink.json
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\Radioact.C2A5D36A.Up2Date
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.dll
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\refint\RadioactivityMonitor.Infrastructure.dll
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\RadioactivityMonitor.Infrastructure.pdb
+D:\RadioactivityMonitor\RadioactivityMonitor.Infrastructure\obj\Debug\net8.0\ref\RadioactivityMonitor.Infrastructure.dll
